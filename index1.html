@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Proof Section</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'League Spartan', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-white min-h-screen flex items-center justify-center p-6 md:p-24 relative overflow-x-hidden">
+  
+  <!-- Decorative Background Shapes (Optional but matches the design pattern) -->
+  <div class="absolute top-0 left-0 -z-10 w-full max-w-[375px] h-[362px] bg-[url('images/bg-pattern-top-mobile.svg')] bg-no-repeat md:max-w-none md:w-[584px] md:h-[362px] md:bg-[url('images/bg-pattern-top-desktop.svg')]"></div>
+  <div class="absolute bottom-0 right-0 -z-10 w-full max-w-[375px] h-[646px] bg-[url('images/bg-pattern-bottom-mobile.svg')] bg-no-repeat bg-right-bottom md:max-w-none md:w-[1085px] md:h-[680px] md:bg-[url('images/bg-pattern-bottom-desktop.svg')]"></div>
+
+  <main class="max-w-6xl w-full flex flex-col gap-12 md:gap-16">
+    
+    <!-- Top Section: Text & Star Ratings -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+      <!-- Heading & Intro Description -->
+      <div class="text-center lg:text-left max-w-md mx-auto lg:mx-0">
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-[hsl(300,43%,22%)] leading-none mb-6">
+          10,000+ of our users love our products.
+        </h1>
+        <p class="text-[hsl(303,10%,53%)] font-medium leading-relaxed">
+          We only provide great products combined with excellent customer service. See what our satisfied customers are saying about our services.
+        </p>
+      </div>
+
+      <!-- Ratings Container (Staggered alignment on desktop) -->
+      <div class="flex flex-col gap-4 w-full max-w-xl mx-auto lg:mx-0">
+        
+        <!-- Rating 1 -->
+        <div class="bg-[hsl(300,24%,96%)] rounded-lg p-4 flex flex-col sm:flex-row items-center gap-4 lg:self-start lg:w-[calc(100%-48px)]">
+          <div class="flex gap-2">
+            <!-- 5 Stars -->
+            <span class="text-amber-500 text-xl">★★★★★</span>
+          </div>
+          <p class="font-bold text-[hsl(300,43%,22%)] text-sm">Rated 5 Stars in Reviews</p>
+        </div>
+
+        <!-- Rating 2 -->
+        <div class="bg-[hsl(300,24%,96%)] rounded-lg p-4 flex flex-col sm:flex-row items-center gap-4 lg:self-center lg:w-[calc(100%-24px)]">
+          <div class="flex gap-2">
+            <span class="text-amber-500 text-xl">★★★★★</span>
+          </div>
+          <p class="font-bold text-[hsl(300,43%,22%)] text-sm">Rated 5 Stars in Report Guru</p>
+        </div>
+
+        <!-- Rating 3 -->
+        <div class="bg-[hsl(300,24%,96%)] rounded-lg p-4 flex flex-col sm:flex-row items-center gap-4 lg:self-end lg:w-[calc(100%-24px)]">
+          <div class="flex gap-2">
+            <span class="text-amber-500 text-xl">★★★★★</span>
+          </div>
+          <p class="font-bold text-[hsl(300,43%,22%)] text-sm">Rated 5 Stars in BestTech</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Bottom Section: Testimonials (Staggered heights on desktop) -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start md:h-[266px]">
+      
+      <!-- Card 1 (Normal Alignment) -->
+      <div class="bg-[hsl(300,43%,22%)] text-white p-8 rounded-xl flex flex-col gap-6 md:self-start">
+        <div class="flex items-center gap-6">
+          <div class="w-10 h-10 rounded-full bg-slate-400 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&fit=crop&q=80" alt="Colton Smith" class="w-full h-full object-cover">
+            </div>
+          <div>
+            <h2 class="font-bold text-base leading-tight">Colton Smith</h2>
+            <p class="text-[hsl(333,80%,67%)] text-sm">Verified Buyer</p>
+          </div>
+        </div>
+        <p class="text-[hsl(300,24%,96%)] text-[15px] leading-relaxed">
+          "We needed the same printed design on the logo we had ordered a week prior. Not only did they find the original order, but we also received it in time. Excellent!"
+        </p>
+      </div>
+
+      <!-- Card 2 (Shifted slightly down on desktop) -->
+      <div class="bg-[hsl(300,43%,22%)] text-white p-8 rounded-xl flex flex-col gap-6 md:mt-4">
+        <div class="flex items-center gap-6">
+          <div class="w-10 h-10 rounded-full bg-slate-400 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&fit=crop&q=80" alt="Irene Roberts" class="w-full h-full object-cover">
+          </div>
+          <div>
+            <h2 class="font-bold text-base leading-tight">Irene Roberts</h2>
+            <p class="text-[hsl(333,80%,67%)] text-sm">Verified Buyer</p>
+          </div>
+        </div>
+        <p class="text-[hsl(300,24%,96%)] text-[15px] leading-relaxed">
+          "Customer service is always excellent and very quick turn around. Completely delighted with the simplicity of the purchase and the speed of delivery."
+        </p>
+      </div>
+
+      <!-- Card 3 (Shifted down further on desktop) -->
+      <div class="bg-[hsl(300,43%,22%)] text-white p-8 rounded-xl flex flex-col gap-6 md:mt-8">
+        <div class="flex items-center gap-6">
+          <div class="w-10 h-10 rounded-full bg-slate-400 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&fit=crop&q=80" alt="Anne Wallace" class="w-full h-full object-cover">
+          </div>
+          <div>
+            <h2 class="font-bold text-base leading-tight">Anne Wallace</h2>
+            <p class="text-[hsl(333,80%,67%)] text-sm">Verified Buyer</p>
+          </div>
+        </div>
+        <p class="text-[hsl(300,24%,96%)] text-[15px] leading-relaxed">
+          "Put in an order with this company and can willingly say that it was a superb experience. The support team was very helpful and responsive. Highly recommended!"
+        </p>
+      </div>
+
+    </section>
+  </main>
+
+</body>
+</html>
